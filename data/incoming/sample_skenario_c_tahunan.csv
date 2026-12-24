@@ -1,0 +1,11 @@
+unit,tanggal_laporan,nama_pic,nik_pic,email_pic,skor_iku,serapan_anggaran,publikasi_scopus,publikasi_sinta,hibah_eksternal_jt,kerjasama_industri,retensi_mhs,kepuasan_dosen,jumlah_kegiatan
+Sistem Informasi,2026-12-15,Budi Santoso,3174010101890001,budi@contoh.ac.id,94.5,92.0,4,12,250,8,96.2,4.6,24
+Teknik Informatika,2026-12-15,Siti Aminah,3174020202900002,siti@contoh.ac.id,91.8,89.5,6,15,320,10,95.4,4.5,28
+Manajemen,2026-12-15,Andi Wijaya,3174030303870003,andi@contoh.ac.id,96.1,94.2,2,10,180,12,97.0,4.7,30
+Akuntansi,2026-12-15,Dewi Lestari,3174040404910004,dewi@contoh.ac.id,88.2,83.4,1,8,120,6,94.1,4.3,19
+Desain Komunikasi Visual,2026-12-15,Raka Pratama,3174050505920005,raka@contoh.ac.id,92.0,90.1,1,7,150,9,95.8,4.5,22
+Ilmu Komunikasi,2026-12-15,Nadia Putri,3174060606930006,nadia@contoh.ac.id,90.4,87.8,2,9,140,7,94.9,4.4,21
+Arsitektur,2026-12-15,Fajar Nugroho,3174070707880007,fajar@contoh.ac.id,89.5,86.0,3,8,200,8,93.7,4.3,18
+Teknik Sipil,2026-12-15,Rina Kusuma,3174080808860008,rina@contoh.ac.id,93.0,91.3,5,11,410,11,96.0,4.6,25
+Pariwisata,2026-12-15,Hendra Saputra,3174090909940009,hendra@contoh.ac.id,87.9,84.0,1,6,95,9,94.5,4.2,20
+Hospitality,2026-12-15,Maya Sari,3174101010950010,maya@contoh.ac.id,91.2,88.7,1,5,110,13,95.6,4.4,23

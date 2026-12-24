@@ -1,0 +1,31 @@
+# Environment & secrets
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Private docs & user uploads
+docs/
+data/uploaded/
+
+# Local SQLite database & generated artifacts
+data/hybriddesk.db
+data/outputs/*.png
+data/outputs/*.docx
+data/outputs/*.json
+
+# Build caches
+frontend/tsconfig.tsbuildinfo
+
+# OS
+.DS_Store

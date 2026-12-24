@@ -1,0 +1,13 @@
+unit,periode,sumber_data,nama_pic,nip_pic,email_pic,no_hp,skor_capaian,serapan_anggaran,publikasi_jurnal,jumlah_kegiatan,rasio_kelulusan,kepuasan_mhs
+Sistem Informasi,2026-Q3,SIAKAD,Budi Santoso,198901012019031001,budi@contoh.ac.id,081234567890,92.5,88.0,6,12,91.2,4.5
+Teknik Informatika,2026-Q3,SIAKAD,Siti Aminah,199002022020032002,siti@contoh.ac.id,081298765432,89.0,84.5,8,10,88.5,4.3
+Manajemen,2026-Q3,KEUANGAN,Andi Wijaya,198703032018031003,andi@contoh.ac.id,081311223344,95.2,91.0,4,14,93.0,4.6
+Akuntansi,2026-Q3,KEUANGAN,Dewi Lestari,199104042021032004,dewi@contoh.ac.id,081522334455,86.4,80.2,3,9,87.4,4.1
+Desain Komunikasi Visual,2026-Q3,SDM,Raka Pratama,199205052022031005,raka@contoh.ac.id,081733445566,90.8,87.3,5,11,90.1,4.4
+Ilmu Komunikasi,2026-Q3,SDM,Nadia Putri,199306062023032006,nadia@contoh.ac.id,081844556677,88.7,85.0,4,10,89.8,4.2
+Sistem Informasi,2026-Q4,LPPM,Budi Santoso,198901012019031001,budi@contoh.ac.id,081234567890,94.0,90.5,7,13,92.0,4.6
+Teknik Informatika,2026-Q4,LPPM,Siti Aminah,199002022020032002,siti@contoh.ac.id,081298765432,91.2,86.8,9,12,89.9,4.4
+Manajemen,2026-Q4,KEMAHASISWAAN,Andi Wijaya,198703032018031003,andi@contoh.ac.id,081311223344,96.0,93.2,5,15,94.1,4.7
+Akuntansi,2026-Q4,KEMAHASISWAAN,Dewi Lestari,199104042021032004,dewi@contoh.ac.id,081522334455,,82.0,3,8,88.0,4.2
+Desain Komunikasi Visual,2026-Q4,PENJAMINAN_MUTU,Raka Pratama,199205052022031005,raka@contoh.ac.id,081733445566,91.5,88.9,6,12,91.0,4.5
+Ilmu Komunikasi,2026-Q4,PENJAMINAN_MUTU,Nadia Putri,199306062023032006,nadia@contoh.ac.id,081844556677,89.4,86.1,5,11,90.3,4.3

@@ -1,0 +1,21 @@
+ID_Log,Bulan,Kategori_Unit,Sub_Kategori,Item_Atau_Kegiatan,Volume_Total,Selesai_Sesuai_Target,Kendala_Atau_Sisa,Catatan_Lapangan_Mentah
+LOG-01,2026-01,Layanan IT,Tiket Gangguan,Penanganan tiket gangguan jaringan & SIAKAD,28,27,1,1 tiket butuh ganti switch lantai 3 selesai dalam 48 jam; teknisi cuma berdua.
+LOG-02,2026-02,Layanan IT,Tiket Gangguan,Penanganan tiket gangguan saat KRS online,34,32,2,2 mahasiswa kendala login SIAKAD saat masa KRS; perlu sinkronisasi server pusat.
+LOG-03,2026-03,Layanan IT,Tiket Gangguan,Pemeliharaan perangkat ruang kuliah,31,30,1,Lampu proyektor ruang 204 putus dan di ganti keesokan harinya.
+LOG-04,2026-04,Layanan IT,Tiket Gangguan,Penanganan gangguan Wi-Fi saat UTS,42,36,6,Lonjakan trafik saat UTS daring bikin 6 tiket gangguan Wi-Fi lewat batas SLA 24 jam.
+LOG-05,2026-05,Layanan IT,Tiket Gangguan,Pemeliharaan PC Lab Bahasa,29,28,1,1 unit PC Lab Bahasa mati power supply karena usia perangkat sdh tua.
+LOG-06,2026-06,Layanan IT,Tiket Gangguan,Dukungan teknis ruang sidang & rapat,36,34,2,2 kali gangguan audio ruang sidang utama saat ujian munaqasyah.
+LOG-07,2026-07,Layanan IT,Tiket Gangguan,Pemeliharaan rutin masa libur semester,25,25,0,Semua tiket terselesaikan di bawah 24 jam; uptime jaringan stabil 99.2%.
+LOG-08,2026-08,Layanan IT,Tiket Gangguan,Dukungan akses jaringan masa PBAK maba,38,34,4,4 kendala akses akun Wi-Fi mahasiswa baru saat kegiatan PBAK berlangsung.
+LOG-09,2026-09,Layanan IT,Tiket Gangguan,Penanganan perangkat multimedia kuliah,44,40,4,4 gangguan kabel HDMI dan proyektor di ruang kuliah lantai 4.
+LOG-10,2026-10,Layanan IT,Tiket Gangguan,Pemeliharaan server arsip lokal,33,32,1,Kapasitas server arsip lokal hampir penuh; perlu backup berkala.
+LOG-11,2026-10,Sarpras,Ruang Kuliah,Kelengkapan Wi-Fi 6 & Proyektor Interaktif,30,24,6,24 ruang sudah pasang Wi-Fi 6 untuk dukung BANPT dan AQUIN; 6 ruang lt 4 msh proyektor lama.
+LOG-12,2026-10,Sarpras,Lab Bahasa,Ketersediaan PC Multimedia Lab Bahasa,40,26,14,26 PC kondisi baik (pengadaan 2024); 14 PC pengadaan 2019 sering hang dan perlu peremajaan.
+LOG-13,2026-10,Kepegawaian,Dosen BSA,Rekap Dosen Tetap & Kualifikasi S3,18,9,9,Usulan jafung 2026: 3 Lektor Kepala dan 1 Guru Besar; proses sinkronisasi data pusat msh lambat.
+LOG-14,2026-10,Kepegawaian,Dosen SPI,Rekap Dosen Tetap & Kualifikasi S3,16,8,8,Usulan jafung 2026: 2 Lektor Kepala dan 2 Lektor; berkas sdh di verifikasi fakultas.
+LOG-15,2026-10,Kepegawaian,Dosen BSI,Rekap Dosen Tetap & Kualifikasi S3,20,10,10,Usulan jafung 2026: 2 Guru Besar dan 3 Lektor; produktivitas publikasi tinggi.
+LOG-16,2026-10,Kepegawaian,Dosen Ilmu Perpustakaan,Rekap Dosen Tetap & Kualifikasi S3,15,6,9,Usulan jafung 2026: 1 Lektor Kepala dan 2 Lektor; 2 dosen sedang tugas belajar S3.
+LOG-17,2026-10,Kepegawaian,Dosen Tarjamah,Rekap Dosen Tetap & Kualifikasi S3,14,5,9,Usulan jafung 2026: 1 Lektor Kepala dan 1 Lektor; butuh pendampingan pengajuan PAK.
+LOG-18,2026-10,Kepegawaian,Dosen Sastra Indonesia,Rekap Dosen Tetap & Kualifikasi S3,13,5,8,Belum ada pengajuan usulan jafung baru di tahun 2026.
+LOG-19,2026-10,Kepegawaian,Dosen Pascasarjana,Rekap Dosen Tetap MBSA & MSPI (S3),16,16,0,Seluruh dosen pascasarjana sdh S3; 1 usulan Guru Besar sedang di proses.
+LOG-20,2026-10,Kepegawaian,Tenaga Kependidikan,Rekap Tendik (18 PNS/PPPK & 10 Non-ASN/BLU),28,28,0,Seluruh 28 tendik sdh ikut diklat digital guna ningkatin kwalitas layanan administrasi.
