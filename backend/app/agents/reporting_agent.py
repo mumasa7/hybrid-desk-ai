@@ -64,7 +64,10 @@ def _build_prompt(
 
     return (
         "Anda adalah analis data & kinerja institusi yang fleksibel dan adaptif. "
-        "Gunakan HANYA DATA AGREGAT ANONIM terverifikasi berikut (jangan mengarang angka baru):\n\n"
+        "Gunakan HANYA DATA AGREGAT ANONIM terverifikasi berikut (jangan mengarang angka baru). "
+        "PENTING: Jangan membuat grafik ASCII/teks (seperti karakter █, ▓, ░, atau blok ```text), "
+        "karena grafik visual resolusi tinggi sudah dibuat otomatis oleh mesin lokal di panel kiri dan dokumen DOCX. "
+        "Gunakan tabel Markdown sederhana atau poin terstruktur bila menyajikan perbandingan angka.\n\n"
         f"Konteks/Skenario: {scenario_type}\n"
         f"Data Terverifikasi:\n{json.dumps(sanitized_summary, indent=2, ensure_ascii=False)}\n\n"
         f"{task_block}"

@@ -38,18 +38,26 @@ export default function MarkdownPreview({ content }: { content: string }) {
   const elements: React.ReactNode[] = [];
   let listItems: React.ReactNode[] = [];
   let listType: "ul" | "ol" | null = null;
+  let inCodeBlock = false;
+  let codeLines: string[] = [];
 
   const flushList = (key: string) => {
     if (!listItems.length) return;
     if (listType === "ol") {
       elements.push(
-        <ol key={key} className="my-2 list-decimal space-y-1 pl-5 text-sm leading-relaxed text-slate-700">
+        <ol
+          key={key}
+          className="my-2 list-decimal space-y-1 pl-5 text-sm leading-relaxed text-slate-700"
+        >
           {listItems}
         </ol>
       );
     } else {
       elements.push(
-        <ul key={key} className="my-2 list-disc space-y-1 pl-5 text-sm leading-relaxed text-slate-700">
+        <ul
+          key={key}
+          className="my-2 list-disc space-y-1 pl-5 text-sm leading-relaxed text-slate-700"
+        >
           {listItems}
         </ul>
       );
@@ -59,7 +67,34 @@ export default function MarkdownPreview({ content }: { content: string }) {
   };
 
   lines.forEach((rawLine, idx) => {
-    const line = rawLine.trim();
+    const trimmed = rawLine.trim();
+
+    if (trimmed.startsWith("```")) {
+      flushList(`list-${idx}`);
+      if (!inCodeBlock) {
+        inCodeBlock = true;
+        codeLines = [];
+      } else {
+        inCodeBlock = false;
+        elements.push(
+          <pre
+            key={`code-${idx}`}
+            className="my-2 overflow-x-auto rounded-lg border border-slate-200 bg-slate-900 px-3.5 py-2.5 font-mono text-[11px] leading-relaxed text-slate-100"
+          >
+            {codeLines.join("\n")}
+          </pre>
+        );
+        codeLines = [];
+      }
+      return;
+    }
+
+    if (inCodeBlock) {
+      codeLines.push(rawLine);
+      return;
+    }
+
+    const line = trimmed;
     if (!line) {
       flushList(`list-${idx}`);
       return;
@@ -84,7 +119,10 @@ export default function MarkdownPreview({ content }: { content: string }) {
     if (line.startsWith("## ")) {
       flushList(`list-${idx}`);
       elements.push(
-        <h2 key={idx} className="mt-4 mb-1.5 border-b border-slate-100 pb-1 text-base font-bold text-slate-900">
+        <h2
+          key={idx}
+          className="mt-4 mb-1.5 border-b border-slate-100 pb-1 text-base font-bold text-slate-900"
+        >
           {renderInline(line.slice(3))}
         </h2>
       );

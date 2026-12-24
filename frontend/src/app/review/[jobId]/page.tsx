@@ -16,6 +16,7 @@ import {
   submitHitlReview,
 } from "@/lib/api";
 import MarkdownPreview from "@/components/MarkdownPreview";
+import InteractiveAnalyticsCharts from "@/components/InteractiveAnalyticsCharts";
 
 interface NumericIndicatorStats {
   count: number;
@@ -105,6 +106,19 @@ export default function ReviewJobPage() {
       return JSON.parse(job.summary_json) as {
         total_rows?: number;
         numeric_indicators?: Record<string, NumericIndicatorStats>;
+        group_summary?: {
+          group_by?: string;
+          indicator?: string;
+          sum_values?: Record<string, number>;
+          mean_values?: Record<string, number>;
+        };
+        category_distributions?: Record<string, Record<string, number>>;
+        period_trend?: {
+          period_column?: string;
+          indicator?: string;
+          values?: Record<string, number>;
+          change_pct?: number;
+        };
       };
     } catch {
       return null;
@@ -136,8 +150,8 @@ export default function ReviewJobPage() {
             <ArrowLeft className="h-3.5 w-3.5" />
             Kembali ke Dashboard
           </Link>
-          <h1 className="mt-1 text-2xl font-bold text-slate-900">
-            Review Side-by-Side (HITL)
+          <h1 className="mt-1 text-xl font-semibold tracking-tight text-slate-900">
+            Tinjauan Laporan
           </h1>
           <p className="text-sm text-slate-600">
             Job: <span className="font-mono text-xs font-semibold">{jobId}</span>
@@ -204,15 +218,7 @@ export default function ReviewJobPage() {
             </div>
           )}
 
-          {job?.chart_path && (
-            <div className="overflow-hidden rounded-lg border border-slate-200 bg-white p-2">
-              <img
-                src={getChartUrl(job.job_id)}
-                alt="Grafik Analitik Deterministik"
-                className="h-auto w-full rounded"
-              />
-            </div>
-          )}
+          <InteractiveAnalyticsCharts summary={parsedSummary} />
 
           {parsedSummary?.numeric_indicators ? (
             <div className="overflow-x-auto">
@@ -371,18 +377,18 @@ export default function ReviewJobPage() {
             <button
               onClick={() => handleReview("APPROVED")}
               disabled={saving}
-              className="inline-flex flex-1 items-center justify-center gap-2 rounded-lg bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-700 disabled:opacity-50"
+              className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-md bg-slate-900 px-4 py-2 text-[13px] font-medium text-white hover:bg-slate-800 disabled:opacity-50"
             >
               <CheckCircle2 className="h-4 w-4" />
-              Approve &amp; Perbarui DOCX
+              Setujui &amp; Simpan DOCX
             </button>
             <button
               onClick={() => handleReview("REVISION")}
               disabled={saving}
-              className="inline-flex items-center justify-center gap-2 rounded-lg border border-amber-300 bg-amber-50 px-4 py-2 text-sm font-semibold text-amber-800 hover:bg-amber-100 disabled:opacity-50"
+              className="inline-flex items-center justify-center gap-1.5 rounded-md border border-slate-300 bg-white px-4 py-2 text-[13px] font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50"
             >
               <RotateCcw className="h-4 w-4" />
-              {saving ? "Merevisi..." : "Minta Revisi"}
+              {saving ? "Merevisi..." : "Kirim Revisi"}
             </button>
           </div>
         </section>

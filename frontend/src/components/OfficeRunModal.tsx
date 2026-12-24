@@ -16,6 +16,7 @@ import AgentScene3D, {
   WORKERS_CONFIG,
 } from "@/components/AgentScene3D";
 import MarkdownPreview from "@/components/MarkdownPreview";
+import InteractiveAnalyticsCharts from "@/components/InteractiveAnalyticsCharts";
 import {
   AuditLog,
   fetchHitlHistory,
@@ -314,6 +315,19 @@ export default function OfficeRunModal({
       return JSON.parse(completedJob.summary_json) as {
         total_rows?: number;
         numeric_indicators?: Record<string, NumericIndicatorStats>;
+        group_summary?: {
+          group_by?: string;
+          indicator?: string;
+          sum_values?: Record<string, number>;
+          mean_values?: Record<string, number>;
+        };
+        category_distributions?: Record<string, Record<string, number>>;
+        period_trend?: {
+          period_column?: string;
+          indicator?: string;
+          values?: Record<string, number>;
+          change_pct?: number;
+        };
       };
     } catch {
       return null;
@@ -325,38 +339,18 @@ export default function OfficeRunModal({
       <div className="flex h-[88vh] w-[95vw] max-w-6xl flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl">
         {/* Header */}
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 px-5 py-3">
-          <div className="flex items-center gap-3">
-            <span
-              className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
-                isError
-                  ? "bg-red-100 text-red-700"
-                  : phase === "review"
-                  ? "bg-emerald-100 text-emerald-700"
-                  : "bg-blue-100 text-blue-700"
-              }`}
-            >
-              {isError ? (
-                "GAGAL"
-              ) : phase === "review" ? (
-                <>
-                  <CheckCircle2 className="h-3.5 w-3.5" />
-                  REVIEW HITL
-                </>
-              ) : (
-                <>
-                  <Loader2 className="h-3.5 w-3.5 animate-spin" />
-                  BEKERJA
-                </>
-              )}
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-700">
+              {isError ? "Gagal" : phase === "review" ? "Tinjauan" : "Diproses"}
             </span>
             <div>
-              <div className="text-sm font-bold text-slate-900">
+              <div className="text-[13px] font-semibold text-slate-900">
                 {phase === "review"
-                  ? `Review Side-by-Side (HITL) — ${completedJob?.job_id ?? ""}`
-                  : `HybridDesk AI — Kantor 3D Live (${scenario})`}
+                  ? `Tinjauan Laporan — ${completedJob?.job_id ?? ""}`
+                  : `Memproses Laporan (${scenario})`}
               </div>
               <div className="text-xs text-slate-500">
-                Berkas: <code className="font-mono">{sourceFile}</code>
+                <span className="font-mono text-[11px]">{sourceFile}</span>
                 {phase === "review" && completedJob?.cycle_time_minutes != null
                   ? ` • ${(completedJob.cycle_time_minutes * 60).toFixed(1)} dtk`
                   : ""}
@@ -502,15 +496,7 @@ export default function OfficeRunModal({
                   </div>
                 )}
 
-                {completedJob?.chart_path && (
-                  <div className="overflow-hidden rounded-lg border border-slate-200 bg-white p-2">
-                    <img
-                      src={getChartUrl(completedJob.job_id)}
-                      alt="Grafik Analitik Deterministik"
-                      className="h-auto w-full rounded"
-                    />
-                  </div>
-                )}
+                <InteractiveAnalyticsCharts summary={parsedSummary} />
 
                 {parsedSummary?.numeric_indicators ? (
                   <div className="overflow-x-auto">
@@ -679,18 +665,18 @@ export default function OfficeRunModal({
                   <button
                     onClick={() => handleReviewSubmit("APPROVED")}
                     disabled={savingReview}
-                    className="inline-flex flex-1 items-center justify-center gap-2 rounded-lg bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-700 disabled:opacity-50"
+                    className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-md bg-slate-900 px-4 py-2 text-[13px] font-medium text-white hover:bg-slate-800 disabled:opacity-50"
                   >
                     <CheckCircle2 className="h-4 w-4" />
-                    {savingReview ? "Menyimpan..." : "Approve & Perbarui DOCX"}
+                    {savingReview ? "Menyimpan..." : "Setujui & Simpan DOCX"}
                   </button>
                   <button
                     onClick={() => handleReviewSubmit("REVISION")}
                     disabled={savingReview}
-                    className="inline-flex items-center justify-center gap-2 rounded-lg border border-amber-300 bg-amber-50 px-4 py-2 text-sm font-semibold text-amber-800 hover:bg-amber-100 disabled:opacity-50"
+                    className="inline-flex items-center justify-center gap-1.5 rounded-md border border-slate-300 bg-white px-4 py-2 text-[13px] font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50"
                   >
                     <RotateCcw className="h-4 w-4" />
-                    {savingReview ? "Merevisi..." : "Minta Revisi"}
+                    {savingReview ? "Merevisi..." : "Kirim Revisi"}
                   </button>
                 </div>
               </section>

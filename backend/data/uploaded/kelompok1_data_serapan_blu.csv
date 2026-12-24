@@ -1,0 +1,25 @@
+ID_Transaksi,Tanggal,Kode_MAK,Pos_Belanja,Unit_Pengusul,Kegiatan,Pagu_Alokasi_IDR,Realisasi_IDR,Status_SPJ,Catatan_Lapangan
+TRX-001,2026-01-22,521111,Belanja Perkantoran & ATK,Tata Usaha FAH,Pengadaan ATK & Kertas Triwulan I,120000000,118500000,Selesai,Kwitansi dan faktur lengkap sesuai e-katalog.
+TRX-002,2026-02-05,521211,Belanja Bahan & Konsumsi,Prodi BSA,Rapat Penyusunan Kurikulum OBE,35000000,33200000,Selesai,Daftar hadir dan notulensi terlampir.
+TRX-003,2026-02-18,522151,Belanja Jasa Profesi,Prodi SPI,Kuliah Tamu Sejarah Peradaban Islam,25000000,25000000,Selesai,Honorarium narasumber sudah dipotong PPh 21.
+TRX-004,2026-03-04,524111,Belanja Perjalanan Dinas,Dekanat,Koordinasi Kerja Sama UIN & Kemenag Pusat,45000000,38400000,Selesai,Tiket dan SPPD telah diverifikasi.
+TRX-005,2026-03-19,521219,Belanja Non-Operasional,Kemahasiswaan,Festival Sastra & Seni Mahasiswa FAH,95000000,62000000,Revisi SPJ,Sebagian kwitansi konsumsi belum bermeterai dan foto dokumentasi kurang lengkap.
+TRX-006,2026-04-08,532111,Belanja Modal Peralatan & Mesin,Lab Bahasa,Pengadaan 20 Unit PC Multimedia Lab Bahasa,420000000,0,Pending Vendor,PO sudah terbit via e-katalog namun vendor meminta perpanjangan waktu impor perangkat.
+TRX-007,2026-04-15,521211,Belanja Bahan & Konsumsi,GJM Fakultas,Workshop Penyusunan Borang Akreditasi Prodi,60000000,58500000,Selesai,SPJ selesai dan sudah masuk arsip BPP.
+TRX-008,2026-04-27,522151,Belanja Jasa Profesi,Prodi Ilmu Perpustakaan,Reviewer Eksternal Kurikulum & RPS,30000000,0,Revisi Pajak,NPWP salah satu reviewer eksternal belum aktif sehingga pencairan tertunda.
+TRX-009,2026-05-11,533111,Belanja Modal Gedung & Bangunan,Bagian Umum,Renovasi Ruang Sidang Utama Lt. 2 & Jalur Disabilitas,350000000,175000000,Termin 1 Cair,Progres fisik 65%; Termin 2 menunggu Berita Acara Pemeriksaan Pekerjaan (BAPP).
+TRX-010,2026-05-20,521111,Belanja Perkantoran & ATK,Tata Usaha FAH,Langganan Toner & Pemeliharaan Mesin Fotokopi,85000000,79000000,Selesai,Tagihan bulanan berjalan lancar.
+TRX-011,2026-06-03,524111,Belanja Perjalanan Dinas,Prodi Tarjamah,Kunjungan Benchmarking Akreditasi Internasional,110000000,98500000,Selesai,Laporan perjalanan dinas dan bukti boarding pass lengkap.
+TRX-012,2026-06-14,521219,Belanja Non-Operasional,DEMA & SEMA FAH,Pelatihan Kepemimpinan & Ormawa Fakultas,75000000,45000000,Revisi SPJ,Panitia terlambat menyerahkan rekap daftar hadir peserta lintas hari.
+TRX-013,2026-06-25,521211,Belanja Bahan & Konsumsi,Prodi Sastra Inggris,Seminar Nasional Sastra & Budaya Kontemporer,55000000,52800000,Selesai,Realisasi efisien; sisa pagu dikembalikan ke kas fakultas.
+TRX-014,2026-07-09,532111,Belanja Modal Peralatan & Mesin,Bagian IT,Pengadaan 12 Unit Proyektor Interaktif Ruang Kuliah,280000000,274000000,Selesai,Barang sudah diterima dan dicatat dalam BMN.
+TRX-015,2026-07-18,522151,Belanja Jasa Profesi,Prodi BSI,Narasumber Lokakarya Penulisan Jurnal Bereputasi,40000000,40000000,Selesai,SPJ lengkap.
+TRX-016,2026-08-04,524111,Belanja Perjalanan Dinas,Tim Akreditasi,Rapat Koordinasi Asesor & Mitra Daerah,65000000,24000000,Efisiensi Daring,Dua kegiatan dialihkan ke Zoom sehingga biaya transport tidak terserap.
+TRX-017,2026-08-19,521219,Belanja Non-Operasional,Prodi SPI,KKN Tematik & Pengabdian Masyarakat Berbasis Arsip,80000000,51000000,Pending Verifikasi,Menunggu verifikasi bukti transfer bantuan transportasi mahasiswa.
+TRX-018,2026-08-28,533111,Belanja Modal Gedung & Bangunan,Bagian Umum,Perbaikan Plafon & AC Ruang Baca Perpustakaan,250000000,173000000,Termin 1 Cair,Pengerjaan selesai 80%; pencairan akhir dijadwalkan bulan depan.
+TRX-019,2026-09-06,521111,Belanja Perkantoran & ATK,Tata Usaha FAH,Pengadaan Kertas & Perlengkapan UTS Ganjil,115000000,112000000,Selesai,Barang sudah didistribusikan ke seluruh prodi.
+TRX-020,2026-09-15,522151,Belanja Jasa Profesi,Magister BSA & SPI,Penguji Eksternal Tesis & Seminar Proposal,70000000,42000000,Pending Verifikasi,Surat tugas penguji baru terbit minggu lalu; proses verifikasi BPP.
+TRX-021,2026-09-22,521211,Belanja Bahan & Konsumsi,Dekanat,Rapat Tinjauan Manajemen (RTM) Triwulan III,45000000,44100000,Selesai,Dokumentasi dan notulensi RTM lengkap.
+TRX-022,2026-09-29,532111,Belanja Modal Peralatan & Mesin,Perpustakaan,Pengadaan Rak Arsip Naskah Kuno & Scanner Buku,150000000,83000000,Termin 1 Cair,Rak sudah terpasang; unit scanner masih dalam proses pengiriman dari penyedia.
+TRX-023,2026-10-07,521219,Belanja Non-Operasional,Kemahasiswaan,Lomba Debat Bahasa Arab & Inggris Tingkat Nasional,90000000,0,Belum Diajukan,Kegiatan baru akan dilaksanakan minggu ketiga Oktober; proposal baru disetujui.
+TRX-024,2026-10-12,524111,Belanja Perjalanan Dinas,Prodi BSA & Tarjamah,Pendampingan Visitasi Akreditasi & Benchmarking,85000000,32000000,Pending Verifikasi,Sebagian tiket dan hotel masih menunggu rincian billing resmi.
